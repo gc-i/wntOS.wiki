@@ -2,16 +2,13 @@
 
 **Purpose:**
 
-Most objects can be displayed in different views depending on the chosen attribute (e.g. pipeline type, pipeline material).
+Views can be used to display information about certain aspects of the water network. They represent PostGIS queries which are stored in the database.
 
-**To display objects in different views do the following steps:**
+**To load views:**
 
-*   Mark the object whose view you want to change as active layer in the layer list.
-*   Select the desired view. The map display and the legend change according to the view.
+* Open a PostGIS layer in QGIS (Ctrl+Shift+D)
+* Connect to the database and unfold the 'useful_views' tree
+* Select the relevant, set the 'feature id' manually and load the layer
 
-**Or**
-
-*   Mark the object whose view you want to change as active layer in the layer list.
-*   Choose one of the view icons in the WNT menu.
-
+**![](images/views.png) **
 **Figure 1:Views**

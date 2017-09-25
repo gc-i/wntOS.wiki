@@ -1,12 +1,10 @@
 ## User Guide
 
+* [[Introduction|Introduction]]
+
 *Overview*
 
 * [[User Interface|UserInterface]]
-* [[User login/logout|Userlogin]]
-
-*Settings*  
-
 * [[User Settings|UserSettings]]
 
 *Add/edit objects*  
